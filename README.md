@@ -27,10 +27,14 @@ Abra `rdo-obra.html` em um navegador atualizado (Chrome, Edge, Safari ou Firefox
 ## Estrutura
 
 ```
-rdo-obra.html   # aplicativo completo (HTML + CSS + JavaScript)
-README.md       # este arquivo
+rdo-obra.html            # aplicativo (sem dados)
+rdo-obra-completo.html   # aplicativo com todos os dados lançados até 21/12/2026 (abre pronto, sem internet)
+dados/dados.json         # cópia dos dados (1.605 registros) no formato do banco do app
+README.md                # este arquivo
 ```
 
 ## Dados
 
-Este repositório contém apenas o código do aplicativo. Nenhum dado de obra, pagamento ou documento anexado é armazenado aqui.
+`rdo-obra-completo.html` e `dados/dados.json` contêm os dados da obra: empreendimento, borderôs, folha, alimentação, fornecedores, funcionários, cronograma, medições, diário, Kanban, pedidos e cadastros. **Mantenha este repositório privado.**
+
+Os anexos (notas fiscais, comprovantes, orçamentos e fotos) não estão incluídos; baixe-os pelo botão **📦 Baixar todas** nas pastas do borderô.
