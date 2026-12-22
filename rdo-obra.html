@@ -1542,7 +1542,7 @@ function aplicarRemoto(docs) {
   if (logoPVFix()) setTimeout(() => { try { save(); } catch (e) {} }, 300);
   if (caixaAlta()) setTimeout(() => { try { save(); } catch (e) {} }, 500);
   if (!OFF) DB.set('S', S).catch(() => {});
-  Object.keys(M).forEach(k => { if (!PJ[k] && S.imgs['proj:' + k]) PJ[k] = '/_blob/' + S.imgs['proj:' + k]; });
+  Object.keys(M).forEach(k => { if (!PJ[k] && S.imgs['proj:' + k]) PJ[k] = urlNuvem('proj:' + k); });
   redesenharSeguro();
 }
 let REDR = false;
@@ -1605,7 +1605,7 @@ async function subirImgsPendentes() {
   let ks = []; try { ks = await DB.keys(); } catch (e) { return; }
   for (const k of ks) { if (!/^(img|proj):/.test(k) || (S.imgs || {})[k]) continue; const u = await DB.get(k); await subirImg(k, u); }
 }
-const urlNuvem = key => (S.imgs || {})[key] ? '/_blob/' + S.imgs[key] : '';
+const urlNuvem = key => (S.imgs || {})[key] ? (window.ANXB && window.ANXB[S.imgs[key]]) || '/_blob/' + S.imgs[key] : '';
 async function iniciarNuvem() {
   if (!window.claude || typeof window.claude.use != 'function') return;
   let db = null; try { db = await window.claude.use('db'); } catch (e) {}
