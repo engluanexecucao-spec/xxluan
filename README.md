@@ -1,6 +1,6 @@
 # RDO – Diário de Obra
 
-Aplicativo web em um único arquivo (`rdo-obra.html`) para gestão de obra: diário de obra, borderôs de pagamento, folha, cronograma físico-financeiro e painel de acompanhamento planejado × executado.
+Aplicativo web em um único arquivo (`xxluan.html`) para gestão de obra: diário de obra, borderôs de pagamento, folha, cronograma físico-financeiro e painel de acompanhamento planejado × executado.
 
 Desenvolvido por **Luan Custódio dos Santos**, engenheiro civil.
 
@@ -20,21 +20,21 @@ Desenvolvido por **Luan Custódio dos Santos**, engenheiro civil.
 
 ## Como usar
 
-Abra `rdo-obra.html` em um navegador atualizado (Chrome, Edge, Safari ou Firefox), no computador ou no celular.
+Abra `xxluan.html` em um navegador atualizado (Chrome, Edge, Safari ou Firefox), no computador ou no celular.
 
 > **Observação:** o armazenamento em nuvem e a sincronização entre usuários funcionam quando o app roda como artefato no Claude. Aberto diretamente do arquivo ou pelo GitHub Pages, o app funciona sem sincronização e sem os dados da obra.
 
 ## Estrutura
 
 ```
-rdo-obra.html            # aplicativo (sem dados)
-rdo-obra-completo.html   # aplicativo com todos os dados e anexos (NF, comprovantes, orçamentos, fotos) até 21/12/2026 — abre pronto, sem internet
+xxluan.html            # aplicativo (sem dados)
+xxluan-completo.html   # aplicativo com todos os dados e anexos (NF, comprovantes, orçamentos, fotos) até 21/12/2026 — abre pronto, sem internet
 dados/dados.json         # cópia dos dados (1.605 registros) no formato do banco do app
 README.md                # este arquivo
 ```
 
 ## Dados
 
-`rdo-obra-completo.html` e `dados/dados.json` contêm os dados da obra: empreendimento, borderôs, folha, alimentação, fornecedores, funcionários, cronograma, medições, diário, Kanban, pedidos e cadastros. **Mantenha este repositório privado.**
+`xxluan-completo.html` e `dados/dados.json` contêm os dados da obra: empreendimento, borderôs, folha, alimentação, fornecedores, funcionários, cronograma, medições, diário, Kanban, pedidos e cadastros. **Mantenha este repositório privado.**
 
-Os anexos já estão dentro do `rdo-obra-completo.html`: basta baixar esse arquivo e abrir no navegador.
+Os anexos já estão dentro do `xxluan-completo.html`: basta baixar esse arquivo e abrir no navegador.
