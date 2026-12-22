@@ -1,4 +1,4 @@
-# RDO – Diário de Obra
+# PDCA Obra
 
 Aplicativo web em um único arquivo (`xxluan.html`) para gestão de obra: diário de obra, borderôs de pagamento, folha, cronograma físico-financeiro e painel de acompanhamento planejado × executado.
 
